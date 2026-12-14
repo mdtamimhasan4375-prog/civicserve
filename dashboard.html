@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My dashboard — CivicServe · Riverbend City</title>
+<meta name="description" content="Your CivicServe applications, reports, appointments and payments.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b4f4a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%23f2a81d' font-family='Arial' font-weight='bold'>C</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>🏛️ Riverbend City resident services · Helpline <a href="tel:+8801700100100">+880 1700-100100</a> (8 AM – 10 PM daily)</span><span>Emergency water leak? <a href="report.html">Report it now</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">🏛️</span><span>CivicServe<small>Riverbend City</small></span></a>
+<nav class="main" id="main-nav"><a href="services.html">Services</a><a href="track.html">Track</a><a href="report.html">Report</a><a href="appointments.html">Appointments</a><a href="bills.html">Bills</a><a href="notices.html">Notices</a><a href="offices.html">Offices</a></nav>
+<div class="nav-tools">
+<button class="icon-btn" id="font-btn" type="button" title="Text size">A / A+</button>
+<button class="icon-btn" id="theme-btn" type="button" title="Dark or light theme">◐</button>
+<span id="auth-slot"></span>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+<div class="page-hero"><div class="wrap"><h1>My dashboard</h1><p>Everything you have applied for, reported, booked and paid — in one place.</p></div></div>
+<section><div class="wrap" id="dashboard-root">
+<h2 id="dash-hello" style="margin-top:0"></h2>
+<div class="dash-grid" id="dash-stats"></div>
+<div class="tabs">
+<button type="button" class="chip active" data-tab="apps">Applications</button>
+<button type="button" class="chip" data-tab="reports">Reports</button>
+<button type="button" class="chip" data-tab="appts">Appointments</button>
+<button type="button" class="chip" data-tab="pays">Payments</button>
+<button type="button" class="chip" data-tab="saved">Saved services</button>
+<button type="button" class="chip" data-tab="notifs">Notifications</button>
+<button type="button" class="chip" data-tab="profile">Profile &amp; password</button>
+</div>
+<div data-panel="apps"><div class="card" id="dash-apps"></div><p><a class="btn" href="services.html">Apply for another service</a></p></div>
+<div data-panel="reports" style="display:none"><div class="card" id="dash-reports"></div></div>
+<div data-panel="appts" style="display:none"><div class="card" id="dash-appts"></div><p><a class="btn" href="appointments.html">Book an appointment</a></p></div>
+<div data-panel="pays" style="display:none"><div class="card" id="dash-pays"></div><p><a class="btn" href="bills.html">Pay a bill</a></p></div>
+<div data-panel="saved" style="display:none"><div id="dash-saved"></div></div>
+<div data-panel="notifs" style="display:none"><div class="card" id="dash-notifs"></div></div>
+<div data-panel="profile" style="display:none"><div class="split-eq">
+<form id="profile-form" class="card"><h3>Profile</h3>
+<div class="field"><label for="pf-name">Full name</label><input id="pf-name" autocomplete="name"><div class="err"></div></div>
+<div class="field"><label for="pf-email">Email (cannot be changed)</label><input id="pf-email" type="email" readonly><div class="err"></div></div>
+<div class="field"><label for="pf-phone">Mobile number</label><input id="pf-phone" type="tel" autocomplete="tel"><div class="err"></div></div>
+<div class="field"><label for="pf-address">Home address</label><input id="pf-address" autocomplete="street-address"><div class="err"></div></div>
+<button class="btn" type="submit">Save profile</button></form>
+<form id="password-form" class="card"><h3>Change password</h3>
+<div class="field"><label for="pw-current">Current password</label><input id="pw-current" type="password" autocomplete="current-password"><div class="err">Current password is incorrect.</div></div>
+<div class="field"><label for="pw-new">New password (at least 8 characters)</label><input id="pw-new" type="password" autocomplete="new-password"><div class="err">Password needs at least 8 characters.</div></div>
+<div class="field"><label for="pw-new2">Repeat new password</label><input id="pw-new2" type="password" autocomplete="new-password"><div class="err">Both passwords must match.</div></div>
+<button class="btn amber" type="submit">Change password</button></form>
+</div></div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">🏛️</span><span>CivicServe<small style="color:#a7c8c2">Riverbend City</small></span></a>
+<p style="max-width:340px">One place for every city service — certificates, bills, licences, repairs and bookings for the residents of Riverbend City.</p>
+<p>📍 14 City Hall Road, Riverbend City 1200<br>📞 +880 1700-100100<br>✉️ help@civicserve.example</p></div>
+<div><h4>Services</h4><a href="services.html?cat=certificates">Certificates &amp; ID</a><a href="services.html?cat=bills">Bills &amp; Payments</a><a href="services.html?cat=permits">Permits &amp; Licences</a><a href="services.html?cat=water">Water</a><a href="services.html?cat=transport">Transport</a><a href="services.html">All services</a></div>
+<div><h4>Quick tasks</h4><a href="track.html">Track an application</a><a href="report.html">Report a problem</a><a href="appointments.html">Book an appointment</a><a href="bills.html">Pay a bill</a><a href="notices.html">City notices</a><a href="offices.html">Service centres</a></div>
+<div><h4>Help</h4><a href="about.html">About CivicServe</a><a href="faq.html">Frequently asked questions</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="dashboard.html">My dashboard</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 CivicServe · Riverbend City resident services</span><span>Serving 12 wards · 4 service centres · 18 online services</span></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

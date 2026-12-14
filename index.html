@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home — CivicServe · Riverbend City</title>
+<meta name="description" content="Apply, track and report — every Riverbend City service in one place.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b4f4a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%23f2a81d' font-family='Arial' font-weight='bold'>C</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>🏛️ Riverbend City resident services · Helpline <a href="tel:+8801700100100">+880 1700-100100</a> (8 AM – 10 PM daily)</span><span>Emergency water leak? <a href="report.html">Report it now</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">🏛️</span><span>CivicServe<small>Riverbend City</small></span></a>
+<nav class="main" id="main-nav"><a href="services.html">Services</a><a href="track.html">Track</a><a href="report.html">Report</a><a href="appointments.html">Appointments</a><a href="bills.html">Bills</a><a href="notices.html">Notices</a><a href="offices.html">Offices</a></nav>
+<div class="nav-tools">
+<button class="icon-btn" id="font-btn" type="button" title="Text size">A / A+</button>
+<button class="icon-btn" id="theme-btn" type="button" title="Dark or light theme">◐</button>
+<span id="auth-slot"></span>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+
+<div class="hero"><img class="bg" src="images/28376204.jpg" alt="Riverbend city skyline over the river at dusk">
+<div class="wrap inner"><span class="eyebrow">Riverbend City · Resident Services</span>
+<h1>City services, without the queue.</h1>
+<p>Apply for certificates and licences, pay your bills, book an appointment or report a problem on your street — from your phone, in minutes.</p>
+<form class="searchbar" id="hero-search"><input id="hero-q" type="search" aria-label="Search services" autocomplete="off"><button class="btn amber" type="submit">Search services</button></form>
+<p class="quick-links">Popular right now: <a href="service.html?id=trade-licence">Trade licence</a><a href="service.html?id=birth-certificate">Birth certificate</a><a href="bills.html">Pay a bill</a><a href="service.html?id=bus-pass">Bus pass</a></p>
+</div></div>
+<div class="wrap"><div class="task-grid">
+<a class="task-card" href="services.html"><span class="task-ico">📝</span><h2>Apply</h2><p>Certificates, licences, connections and passes — 18 services with clear fees and document lists.</p><span class="go">Browse services →</span></a>
+<a class="task-card" href="track.html"><span class="task-ico">🔎</span><h2>Track</h2><p>Enter your reference number and see exactly where your application or report stands.</p><span class="go">Track with reference →</span></a>
+<a class="task-card" href="report.html"><span class="task-ico">🛠️</span><h2>Report a problem</h2><p>Pothole, dark streetlight, missed waste collection or a water leak — tell us and we will fix it.</p><span class="go">Report now →</span></a>
+</div></div>
+<section><div class="wrap">
+<div class="notice-strip" style="margin-bottom:34px"><span>📢</span><span><b>Water notice:</b> supply pause in Wards 7–9 on 18 December, 10 AM – 4 PM.</span><a href="notices.html"><b>Read all notices →</b></a></div>
+<div class="sec-head"><div><h2>What do you need today?</h2><p>Services grouped the way residents talk about them — pick a category to see fees, documents and processing times.</p></div><a class="btn ghost" href="services.html">All 18 services</a></div>
+<div class="cat-grid" id="cat-grid"></div>
+</div></section>
+<section class="alt"><div class="wrap">
+<div class="sec-head"><div><h2>Most used this month</h2><p>Rated by residents after each completed service. Save the ones you use often.</p></div></div>
+<div class="grid3" id="popular-grid"></div>
+</div></section>
+<section class="stats"><div class="wrap"><div class="stats-grid">
+<div class="stat"><b data-count="48260">0</b><span>Applications completed in 2026</span></div>
+<div class="stat"><b data-count="94" data-suffix="%">0</b><span>Finished within the promised time</span></div>
+<div class="stat"><b data-count="12740">0</b><span>Street problems fixed this year</span></div>
+<div class="stat"><b>4.6/5</b><span>Average resident rating</span></div>
+</div></div></section>
+<section><div class="wrap">
+<div class="sec-head"><div><h2>How CivicServe works</h2><p>The same four steps for every service, so you always know what happens next.</p></div></div>
+<div class="steps">
+<div class="step"><span class="num">1</span><h3>Choose a service</h3><p>See the exact fee, documents and processing time before you start — no surprises.</p></div>
+<div class="step"><span class="num">2</span><h3>Apply in minutes</h3><p>Fill the guided form on your phone. Your draft saves automatically if you get interrupted.</p></div>
+<div class="step"><span class="num">3</span><h3>Track every stage</h3><p>Your reference number shows each step with dates, from received to ready.</p></div>
+<div class="step"><span class="num">4</span><h3>Collect or receive</h3><p>We notify you the moment it is ready at your chosen service centre.</p></div>
+</div>
+<div class="split" style="margin-top:44px">
+<div class="img-band"><img src="images/8867432.jpg" alt="CivicServe helpline team helping residents"></div>
+<div class="card"><h3>Prefer to talk to a person?</h3><p style="color:var(--muted)">Our helpline team answers in Bangla and English, 8:00 AM to 10:00 PM every day. Senior citizens can also get free form-filling help at the Central Library community desk.</p>
+<p><a class="btn" href="tel:+8801700100100">📞 +880 1700-100100</a> <a class="btn ghost" href="offices.html">Visit a centre</a></p>
+<p style="color:var(--muted)">Average wait this week: <b>under 2 minutes</b> by phone, about <b>14 minutes</b> in person.</p></div>
+</div>
+</div></section>
+<section class="alt"><div class="wrap">
+<div class="sec-head"><div><h2>Residents on CivicServe</h2><p>Recent feedback from completed applications and repairs.</p></div></div>
+<div class="grid3">
+<div class="testi"><div class="stars">★★★★★</div><p>"Renewed my shop's trade licence from home in ten minutes. The tracking page showed every step, and I collected it on the sixth day."</p><div class="who"><span class="avatar">RA</span><div><b>Rahim Uddin</b><br><small style="color:var(--muted)">Shop owner, Northgate · Trade licence</small></div></div></div>
+<div class="testi"><div class="stars">★★★★★</div><p>"Reported a broken streetlight on our lane at night. By the third evening the crew had replaced it. I could watch the status change on my phone."</p><div class="who"><span class="avatar">FS</span><div><b>Fatema Sultana</b><br><small style="color:var(--muted)">Teacher, Riverside · Streetlight repair</small></div></div></div>
+<div class="testi"><div class="stars">★★★★☆</div><p>"Booked a picnic spot at Riverside Park for my daughter's birthday and paid the water bill in the same sitting. Everything just worked."</p><div class="who"><span class="avatar">AK</span><div><b>Arif Khan</b><br><small style="color:var(--muted)">Bank officer, Library Square · Park booking</small></div></div></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<div class="sec-head"><div><h2>Service centres near you</h2><p>Four centres across the city, with live queue estimates before you leave home.</p></div><a class="btn ghost" href="offices.html">All centres</a></div>
+<div class="grid3" id="home-offices"></div>
+<div class="split-eq" style="margin-top:44px">
+<div><h2>Common questions</h2><div class="accordion" id="home-faq"></div><p style="margin-top:14px"><a href="faq.html"><b>See all questions →</b></a></p></div>
+<div class="card"><h3>City notices in your inbox</h3><p style="color:var(--muted)">Water pauses, road works, rebate deadlines and community events — one short email every Friday morning.</p>
+<form id="newsletter-form"><div class="field"><label for="newsletter-email">Email address</label><div class="newsletter"><input id="newsletter-email" type="email" autocomplete="email"><button class="btn amber" type="submit">Subscribe</button></div><div class="err">Please enter a valid email address.</div></div></form>
+<p style="color:var(--muted);font-size:.88rem">Join 18,420 residents already subscribed. Unsubscribe anytime with one tap.</p></div>
+</div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">🏛️</span><span>CivicServe<small style="color:#a7c8c2">Riverbend City</small></span></a>
+<p style="max-width:340px">One place for every city service — certificates, bills, licences, repairs and bookings for the residents of Riverbend City.</p>
+<p>📍 14 City Hall Road, Riverbend City 1200<br>📞 +880 1700-100100<br>✉️ help@civicserve.example</p></div>
+<div><h4>Services</h4><a href="services.html?cat=certificates">Certificates &amp; ID</a><a href="services.html?cat=bills">Bills &amp; Payments</a><a href="services.html?cat=permits">Permits &amp; Licences</a><a href="services.html?cat=water">Water</a><a href="services.html?cat=transport">Transport</a><a href="services.html">All services</a></div>
+<div><h4>Quick tasks</h4><a href="track.html">Track an application</a><a href="report.html">Report a problem</a><a href="appointments.html">Book an appointment</a><a href="bills.html">Pay a bill</a><a href="notices.html">City notices</a><a href="offices.html">Service centres</a></div>
+<div><h4>Help</h4><a href="about.html">About CivicServe</a><a href="faq.html">Frequently asked questions</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="dashboard.html">My dashboard</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 CivicServe · Riverbend City resident services</span><span>Serving 12 wards · 4 service centres · 18 online services</span></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

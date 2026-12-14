@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply — CivicServe · Riverbend City</title>
+<meta name="description" content="Apply for a Riverbend City service online.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b4f4a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%23f2a81d' font-family='Arial' font-weight='bold'>C</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>🏛️ Riverbend City resident services · Helpline <a href="tel:+8801700100100">+880 1700-100100</a> (8 AM – 10 PM daily)</span><span>Emergency water leak? <a href="report.html">Report it now</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">🏛️</span><span>CivicServe<small>Riverbend City</small></span></a>
+<nav class="main" id="main-nav"><a href="services.html">Services</a><a href="track.html">Track</a><a href="report.html">Report</a><a href="appointments.html">Appointments</a><a href="bills.html">Bills</a><a href="notices.html">Notices</a><a href="offices.html">Offices</a></nav>
+<div class="nav-tools">
+<button class="icon-btn" id="font-btn" type="button" title="Text size">A / A+</button>
+<button class="icon-btn" id="theme-btn" type="button" title="Dark or light theme">◐</button>
+<span id="auth-slot"></span>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+<div class="page-hero"><div class="wrap"><h1>Apply online</h1><p>A guided form with your draft saved on this device as you go. You only pay after your documents are accepted.</p></div></div>
+<section><div class="wrap" id="apply-root" style="max-width:860px">
+<div id="apply-form-wrap">
+<h2 id="apply-title" style="margin-bottom:4px"></h2><p id="apply-meta" style="color:var(--muted);margin-top:0"></p>
+<div class="progress"><i id="apply-progress" style="width:25%"></i></div>
+<p id="apply-step-label" style="font-weight:700"></p>
+<div class="card">
+<div id="apply-step-1">
+<div class="form-grid">
+<div class="field"><label for="ap-for">Applying for</label><select id="ap-for"><option>Myself</option><option>A family member</option><option>My business</option></select><div class="err"></div></div><div class="field"><label for="ap-name">Full name of applicant</label><input id="ap-name" autocomplete="name"><div class="err">Please enter the applicant's full name.</div></div><div class="field"><label for="ap-phone">Mobile number</label><input id="ap-phone" type="tel" autocomplete="tel"><div class="err">Enter a valid mobile number (at least 10 digits).</div></div><div class="field"><label for="ap-email">Email address</label><input id="ap-email" type="email" autocomplete="email"><div class="err">Enter a valid email address for updates.</div></div><div class="field"><label for="ap-nid">National ID number</label><input id="ap-nid" inputmode="numeric"><div class="err">Enter the national ID number (at least 10 digits).</div></div></div><p style="text-align:right"><button class="btn" type="button" data-next>Continue →</button></p></div>
+<div id="apply-step-2" style="display:none"><div class="form-grid">
+<div class="field"><label for="ap-ward">Ward</label><select id="ap-ward"></select><div class="err"></div></div><div class="field"><label for="ap-address">Full address</label><input id="ap-address" autocomplete="street-address"><div class="err">Please enter the full address.</div></div><div class="field full"><label for="ap-details">Details of your request</label><textarea id="ap-details" rows="4"></textarea><div class="err">Please describe your request in a few lines.</div></div>
+</div><p style="display:flex;justify-content:space-between"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn" type="button" data-next>Continue →</button></p></div>
+<div id="apply-step-3" style="display:none">
+<h3>Confirm your documents</h3><p style="color:var(--muted)">Tick each document you have ready. You will show them at collection or if the officer asks.</p>
+<div id="ap-docs"></div>
+<label class="check"><input type="checkbox" id="ap-declare"><span>I declare that the information given is true.<small>False information can cancel the application and any document issued from it.</small></span></label>
+<p style="display:flex;justify-content:space-between"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn" type="button" data-next>Review application →</button></p></div>
+<div id="apply-step-4" style="display:none">
+<h3>Review before submitting</h3><div id="apply-review"></div>
+<p style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><button class="btn ghost" type="button" data-back>← Back</button><button class="btn amber" type="button" id="apply-submit">Submit application</button></p></div>
+</div>
+<p id="draft-note" style="color:var(--muted);font-size:.9rem"></p>
+</div>
+<div id="apply-success" style="display:none"></div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">🏛️</span><span>CivicServe<small style="color:#a7c8c2">Riverbend City</small></span></a>
+<p style="max-width:340px">One place for every city service — certificates, bills, licences, repairs and bookings for the residents of Riverbend City.</p>
+<p>📍 14 City Hall Road, Riverbend City 1200<br>📞 +880 1700-100100<br>✉️ help@civicserve.example</p></div>
+<div><h4>Services</h4><a href="services.html?cat=certificates">Certificates &amp; ID</a><a href="services.html?cat=bills">Bills &amp; Payments</a><a href="services.html?cat=permits">Permits &amp; Licences</a><a href="services.html?cat=water">Water</a><a href="services.html?cat=transport">Transport</a><a href="services.html">All services</a></div>
+<div><h4>Quick tasks</h4><a href="track.html">Track an application</a><a href="report.html">Report a problem</a><a href="appointments.html">Book an appointment</a><a href="bills.html">Pay a bill</a><a href="notices.html">City notices</a><a href="offices.html">Service centres</a></div>
+<div><h4>Help</h4><a href="about.html">About CivicServe</a><a href="faq.html">Frequently asked questions</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="dashboard.html">My dashboard</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 CivicServe · Riverbend City resident services</span><span>Serving 12 wards · 4 service centres · 18 online services</span></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

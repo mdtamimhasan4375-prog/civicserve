@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report a problem — CivicServe · Riverbend City</title>
+<meta name="description" content="Report a pothole, streetlight, waste, water or park problem.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b4f4a'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='%23f2a81d' font-family='Arial' font-weight='bold'>C</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>🏛️ Riverbend City resident services · Helpline <a href="tel:+8801700100100">+880 1700-100100</a> (8 AM – 10 PM daily)</span><span>Emergency water leak? <a href="report.html">Report it now</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">🏛️</span><span>CivicServe<small>Riverbend City</small></span></a>
+<nav class="main" id="main-nav"><a href="services.html">Services</a><a href="track.html">Track</a><a href="report.html">Report</a><a href="appointments.html">Appointments</a><a href="bills.html">Bills</a><a href="notices.html">Notices</a><a href="offices.html">Offices</a></nav>
+<div class="nav-tools">
+<button class="icon-btn" id="font-btn" type="button" title="Text size">A / A+</button>
+<button class="icon-btn" id="theme-btn" type="button" title="Dark or light theme">◐</button>
+<span id="auth-slot"></span>
+<button class="icon-btn burger" id="burger" type="button" aria-label="Menu">☰</button>
+</div></div></header>
+<div class="page-hero"><div class="wrap"><h1>Report a problem</h1><p>No account needed. You get a reference number immediately and can watch the repair progress.</p></div></div>
+<section><div class="wrap" style="max-width:860px">
+<form id="report-form" class="card">
+<h3>What is the problem?</h3><div class="radio-cards" style="margin-bottom:22px"><button type="button" class="radio-card sel" data-report-cat="Pothole / road damage"><span class="ico">🕳️</span>Pothole / road damage</button><button type="button" class="radio-card" data-report-cat="Streetlight not working"><span class="ico">💡</span>Streetlight not working</button><button type="button" class="radio-card" data-report-cat="Missed waste collection"><span class="ico">🗑️</span>Missed waste collection</button><button type="button" class="radio-card" data-report-cat="Water leak / low pressure"><span class="ico">💧</span>Water leak / low pressure</button><button type="button" class="radio-card" data-report-cat="Blocked drain"><span class="ico">🌧️</span>Blocked drain</button><button type="button" class="radio-card" data-report-cat="Park or playground issue"><span class="ico">🌳</span>Park or playground issue</button></div>
+<div class="form-grid">
+<div class="field"><label for="rp-ward">Ward</label><select id="rp-ward"></select><div class="err"></div></div>
+<div class="field"><label for="rp-location">Exact location / nearest landmark</label><input id="rp-location"><div class="err">Tell us where the problem is.</div></div>
+<div class="field"><label for="rp-urgency">Urgency</label><select id="rp-urgency"><option>Normal — fix within the week</option><option>Urgent — safety risk</option><option>Low — when crew is nearby</option></select><div class="err"></div></div>
+<div class="field"><label for="rp-photo">Photo (optional)</label><input id="rp-photo" type="file" accept="image/*"><div class="err"></div></div>
+<div class="field full"><label for="rp-desc">Describe the problem</label><textarea id="rp-desc" rows="4"></textarea><div class="err">Please describe the problem in at least 12 characters.</div></div>
+<div class="field"><label for="rp-name">Your name</label><input id="rp-name" autocomplete="name"><div class="err">Please enter your name.</div></div>
+<div class="field"><label for="rp-phone">Mobile number</label><input id="rp-phone" type="tel" autocomplete="tel"><div class="err">Enter a valid mobile number so the crew can reach you.</div></div>
+</div>
+<button class="btn amber" type="submit" style="width:100%">Submit report</button>
+<p style="color:var(--muted);font-size:.9rem">Urgent hazards near schools and hospitals are visited within 48 hours. Your phone number is only used for this report.</p>
+</form>
+<div id="report-success" style="display:none"></div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">🏛️</span><span>CivicServe<small style="color:#a7c8c2">Riverbend City</small></span></a>
+<p style="max-width:340px">One place for every city service — certificates, bills, licences, repairs and bookings for the residents of Riverbend City.</p>
+<p>📍 14 City Hall Road, Riverbend City 1200<br>📞 +880 1700-100100<br>✉️ help@civicserve.example</p></div>
+<div><h4>Services</h4><a href="services.html?cat=certificates">Certificates &amp; ID</a><a href="services.html?cat=bills">Bills &amp; Payments</a><a href="services.html?cat=permits">Permits &amp; Licences</a><a href="services.html?cat=water">Water</a><a href="services.html?cat=transport">Transport</a><a href="services.html">All services</a></div>
+<div><h4>Quick tasks</h4><a href="track.html">Track an application</a><a href="report.html">Report a problem</a><a href="appointments.html">Book an appointment</a><a href="bills.html">Pay a bill</a><a href="notices.html">City notices</a><a href="offices.html">Service centres</a></div>
+<div><h4>Help</h4><a href="about.html">About CivicServe</a><a href="faq.html">Frequently asked questions</a><a href="contact.html">Contact us</a><a href="login.html">Log in</a><a href="signup.html">Create account</a><a href="dashboard.html">My dashboard</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 CivicServe · Riverbend City resident services</span><span>Serving 12 wards · 4 service centres · 18 online services</span></div>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
